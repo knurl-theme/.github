@@ -4,7 +4,7 @@ Bug reports, port requests and fixes are welcome.
 
 ## Report a problem
 
-Open an issue in the repository of the app you use. A screenshot helps, along with the theme's name, such as Knurl Cobalt Dark, and the app's version.
+Open an issue in the repository of the app you use. A screenshot helps, along with the theme's name, such as Knurl Poster Dark, and the app's version.
 
 ## Fix a theme
 
@@ -23,8 +23,8 @@ Colors live in the [palette](https://github.com/knurl-theme/palette), never in a
 
 Some things stay the same:
 
-- The accent leads, and everything else is quiet.
-- Red, yellow, green and the other signal colors mean the same thing in every accent. Green is added, blue is modified, red is deleted.
+- Each sibling's color leads, and everything else is quiet.
+- Red, yellow, green and the other signal colors mean the same thing in every sibling. Green is added, blue is modified, red is deleted.
 - Text passes WCAG AA. The palette's build checks it.
 
 ## Suggest an app
