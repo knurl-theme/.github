@@ -14,14 +14,14 @@ body:
       label: Theme
       multiple: true
       options:
-        - Knurl Cobalt Light
-        - Knurl Cobalt Dark
-        - Knurl Copper Light
-        - Knurl Copper Dark
-        - Knurl Garnet Light
-        - Knurl Garnet Dark
-        - Knurl Malachite Light
-        - Knurl Malachite Dark
+        - Knurl Poster Light
+        - Knurl Poster Dark
+        - Knurl Brass Light
+        - Knurl Brass Dark
+        - Knurl Enamel Light
+        - Knurl Enamel Dark
+        - Knurl Patina Light
+        - Knurl Patina Dark
     validations:
       required: true
   - type: input
