@@ -4,8 +4,8 @@ Knurl is a light and dark theme with quiet grays and an accent of your choice: C
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/thymer/main/screenshot-dark.png">
-    <img src="https://raw.githubusercontent.com/knurl-theme/thymer/main/screenshot.png" alt="Thymer in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/thymer/main/docs/screenshots/cobalt-dark.webp">
+    <img src="https://raw.githubusercontent.com/knurl-theme/thymer/main/docs/screenshots/cobalt-light.webp" alt="Thymer in Knurl Cobalt">
   </picture>
 </a>
 

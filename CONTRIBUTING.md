@@ -29,4 +29,4 @@ Some things stay the same:
 
 ## Suggest an app
 
-Open a [port request](https://github.com/knurl-theme/palette/issues/new?template=port.yml). If you want to make the port yourself, say so there. The palette explains [how a theme is built](https://github.com/knurl-theme/palette#make-a-theme-for-another-app).
+Open a [port request](https://github.com/knurl-theme/palette/issues/new?template=port.yml). If you want to make the port yourself, say so there. The palette explains [how a theme is built](https://github.com/knurl-theme/palette#make-a-theme-for-another-app). Its pictures are [made the same way](https://github.com/knurl-theme/knurl-theme.github.io#add-an-app) as every other app's.
