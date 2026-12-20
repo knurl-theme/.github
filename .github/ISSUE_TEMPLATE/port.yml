@@ -1,0 +1,26 @@
+name: Port request
+description: Suggest an app that should have Knurl.
+title: "Port: "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Its name and website.
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: How do themes work there?
+      description: A link to the app's theme documentation, if it has any.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to help?
+      options:
+        - I can make it
+        - I can test it
+        - Just suggesting
+    validations:
+      required: true

@@ -16,3 +16,5 @@ Knurl is a light and dark theme with quiet grays and an accent of your choice: C
 - [Zed](https://github.com/knurl-theme/zed)
 
 Every version shares one [palette](https://github.com/knurl-theme/palette).
+
+Missing an app? [Request a port](https://github.com/knurl-theme/palette/issues/new?template=port.yml) or [help make one](https://github.com/knurl-theme/.github/blob/main/CONTRIBUTING.md).
