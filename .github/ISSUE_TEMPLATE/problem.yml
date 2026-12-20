@@ -1,0 +1,33 @@
+name: Problem with a theme
+description: Something is hard to read, the wrong color or doesn't install.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Add a screenshot if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      multiple: true
+      options:
+        - Knurl Cobalt Light
+        - Knurl Cobalt Dark
+        - Knurl Copper Light
+        - Knurl Copper Dark
+        - Knurl Garnet Light
+        - Knurl Garnet Dark
+        - Knurl Malachite Light
+        - Knurl Malachite Dark
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App and version
+      placeholder: Obsidian 1.15.1 on macOS
+    validations:
+      required: true
