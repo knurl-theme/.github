@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://knurl-theme.github.io/logo/lockup/poster-dark.svg">
+  <img src="https://knurl-theme.github.io/logo/lockup/poster-light.svg" alt="Knurl" height="56">
+</picture>
+
 Mid-century modernism for the working desk.
 
 Knurl is a light and dark theme with quiet, slightly cool grays, in four themes: Poster, Brass, Enamel and Patina.
