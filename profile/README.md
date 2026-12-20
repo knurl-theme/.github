@@ -1,9 +1,11 @@
 Mid-century modernism for the working desk.
 
-Knurl is a light and dark theme with quiet grays and a single accent color.
+Knurl is a light and dark theme with quiet grays and one accent: Cobalt, Copper, Garnet or Malachite.
 
-[![The same Thymer note in Knurl Light and Knurl Dark](https://raw.githubusercontent.com/knurl-theme/thymer/main/screenshot.png)](https://github.com/knurl-theme/thymer)
+[![One Thymer note in four windows: Cobalt and Garnet in light, Copper and Malachite in dark](https://raw.githubusercontent.com/knurl-theme/thymer/main/screenshot.png)](https://github.com/knurl-theme/thymer)
 
 ## Available for
 
 - [Thymer](https://github.com/knurl-theme/thymer)
+
+Every version shares one [palette](https://github.com/knurl-theme/palette).
