@@ -23,8 +23,8 @@ Colors live in the [palette](https://github.com/knurl-theme/palette), never in a
 
 Some things stay the same:
 
-- Each sibling's color leads, and everything else is quiet.
-- Red, yellow, green and the other signal colors mean the same thing in every sibling. Green is added, blue is modified, red is deleted.
+- Each theme's main color is used sparingly, and everything else is gray.
+- Red, yellow, green and the other signal colors mean the same thing in every theme. Green is added, blue is modified, red is deleted.
 - Text passes WCAG AA. The palette's build checks it.
 
 ## Suggest an app

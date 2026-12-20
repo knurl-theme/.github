@@ -1,6 +1,6 @@
 Mid-century modernism for the working desk.
 
-Knurl is a light and dark theme with quiet, slightly cool grays, in four siblings: Poster, Brass, Enamel and Patina.
+Knurl is a light and dark theme with quiet, slightly cool grays, in four themes: Poster, Brass, Enamel and Patina.
 
 <a href="https://knurl-theme.github.io">
   <picture>
