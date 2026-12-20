@@ -6,8 +6,11 @@ Knurl is a light and dark theme with quiet grays and an accent of your choice: C
 
 ## Available for
 
+- [Ghostty](https://github.com/knurl-theme/ghostty)
 - [Obsidian](https://github.com/knurl-theme/obsidian)
+- [Raycast](https://github.com/knurl-theme/raycast)
 - [Thymer](https://github.com/knurl-theme/thymer)
 - [Visual Studio Code](https://github.com/knurl-theme/vscode)
+- [Zed](https://github.com/knurl-theme/zed)
 
 Every version shares one [palette](https://github.com/knurl-theme/palette).
