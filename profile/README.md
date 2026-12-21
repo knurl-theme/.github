@@ -16,11 +16,14 @@ Knurl is a light and dark theme with quiet, slightly cool grays, in four themes:
 
 ## Available for
 
+- [bat](https://github.com/knurl-theme/sublime#bat)
+- [delta](https://github.com/knurl-theme/sublime#delta)
 - [Ghostty](https://github.com/knurl-theme/ghostty)
 - [Neovim](https://github.com/knurl-theme/neovim)
 - [Obsidian](https://github.com/knurl-theme/obsidian)
 - [Raycast](https://github.com/knurl-theme/raycast)
 - [Rex](https://github.com/knurl-theme/ghostty#rex)
+- [Sublime Text](https://github.com/knurl-theme/sublime)
 - [Thymer](https://github.com/knurl-theme/thymer)
 - [Visual Studio Code](https://github.com/knurl-theme/vscode)
 - [Zed](https://github.com/knurl-theme/zed)
