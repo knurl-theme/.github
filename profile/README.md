@@ -9,8 +9,8 @@ Knurl is a light and dark theme with quiet, slightly cool grays, in four themes:
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/thymer/main/docs/screenshots/poster-dark.webp">
-    <img src="https://raw.githubusercontent.com/knurl-theme/thymer/main/docs/screenshots/poster-light.webp" alt="Thymer in Knurl Poster">
+    <source media="(prefers-color-scheme: dark)" srcset="https://knurl-theme.github.io/thymer/poster-dark.avif">
+    <img src="https://knurl-theme.github.io/thymer/poster-light.avif" alt="Thymer in Knurl Poster">
   </picture>
 </a>
 
