@@ -20,6 +20,7 @@ Knurl is a light and dark theme with quiet, slightly cool grays, in four themes:
 - [delta](https://github.com/knurl-theme/sublime#delta)
 - [Ghostty](https://github.com/knurl-theme/ghostty)
 - [JetBrains IDEs](https://github.com/knurl-theme/jetbrains)
+- [kitty](https://github.com/knurl-theme/kitty)
 - [Neovim](https://github.com/knurl-theme/neovim)
 - [Obsidian](https://github.com/knurl-theme/obsidian)
 - [pi](https://github.com/knurl-theme/pi)
