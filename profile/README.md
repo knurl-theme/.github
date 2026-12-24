@@ -22,6 +22,7 @@ Knurl is a light and dark theme with quiet, slightly cool grays, in four themes:
 - [JetBrains IDEs](https://github.com/knurl-theme/jetbrains)
 - [Neovim](https://github.com/knurl-theme/neovim)
 - [Obsidian](https://github.com/knurl-theme/obsidian)
+- [pi](https://github.com/knurl-theme/pi)
 - [Raycast](https://github.com/knurl-theme/raycast)
 - [Rex](https://github.com/knurl-theme/ghostty#rex)
 - [Sublime Text](https://github.com/knurl-theme/sublime)
